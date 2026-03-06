@@ -1,0 +1,119 @@
+﻿@page
+@model IndexModel
+@{
+ViewData["Title"] = "Home";
+}
+
+<div class="relative h-[500px]">
+    <div class="absolute inset-0 z-0">
+        <img src="~/src/istockphoto-831860650-1024x1024.jpg"
+             alt="Campus green space with students"
+             class="w-full h-full object-cover object-center">
+        <div class="absolute inset-0 bg-gradient-to-t from-swamp-900/80 to-swamp-900/20"></div>
+    </div>
+
+    <div class="relative z-10 h-full flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl font-extrabold text-white sm:text-5xl md:text-6xl">
+                Hop Into Campus Life
+            </h1>
+            <p class="mt-4 max-w-md mx-auto text-lg text-swamp-300 sm:text-xl md:mt-6 md:max-w-2xl">
+                Connect with classmates through lilypad groups and swamp chats.
+            </p>
+            <div class="mt-5 max-w-md mx-auto sm:flex sm:justify-center md:mt-8">
+                <a asp-page="/Index">
+                    <span class="inline-block w-full bg-swamp-500 text-white px-8 py-3 rounded-full text-lg font-semibold hover:bg-swamp-100 hover:text-swamp-600 sm:w-auto">
+                        Join the Swamp
+                    </span>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="max-w-7xl mx-auto py-16 px-4 sm:py-24 sm:px-6 lg:px-8">
+    <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white p-6 rounded-xl shadow-sm">
+            <div class="w-12 h-12 bg-swamp-100 rounded-lg flex items-center justify-center">
+                <span class="text-swamp-600 font-bold text-xl">1</span>
+            </div>
+            <h3 class="mt-4 text-xl font-semibold text-swamp-900">Quick Ribbits</h3>
+            <p class="mt-2 text-swamp-600">
+                Share short updates, questions, or campus alerts in 280 characters or less.
+            </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow-sm">
+            <div class="w-12 h-12 bg-swamp-100 rounded-lg flex items-center justify-center">
+                <span class="text-swamp-600 font-bold text-xl">2</span>
+            </div>
+            <h3 class="mt-4 text-xl font-semibold text-swamp-900">Pond Groups</h3>
+            <p class="mt-2 text-swamp-600">
+                Join or create groups for your dorm, classes, clubs, or interests.
+            </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow-sm">
+            <div class="w-12 h-12 bg-swamp-100 rounded-lg flex items-center justify-center">
+                <span class="text-swamp-600 font-bold text-xl">3</span>
+            </div>
+            <h3 class="mt-4 text-xl font-semibold text-swamp-900">Firefly Events</h3>
+            <p class="mt-2 text-swamp-600">
+                Never miss a campus event, party, or study session again.
+            </p>
+        </div>
+    </div>
+</div>
+
+<div id="subscribePopup"
+     class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-[100]">
+    <div class="bg-white rounded-xl max-w-md w-full p-6 relative shadow-lg">
+        <div class="text-center">
+            <div class="mx-auto w-24 h-24 bg-swamp-100 rounded-full flex items-center justify-center mb-4">
+                <img src="~/images/green-toad-wink.svg" alt="The toad approves" class="w-16 h-16">
+            </div>
+            <h3 class="text-xl font-bold text-swamp-900 mb-2">You're In the Pond!</h3>
+            <p class="text-swamp-700">
+                Thanks for hopping on board! Check your inbox for
+                <span class="italic">swamp updates</span>.
+            </p>
+            <button onclick="closeSubscribePopup()"
+                    class="mt-6 bg-swamp-500 text-white px-6 py-2 rounded-full hover:bg-swamp-600 transition-colors"
+                    type="button">
+                Ribbitastic!
+            </button>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+<script>
+    function handleSubscribe(e) {
+        e.preventDefault();
+        const email = document.getElementById('subscribeEmail').value;
+
+        if (/^\S+@@\S+\.\S+$/.test(email)) {
+            showSubscribePopup();
+            document.getElementById('subscribeEmail').value = '';
+        }
+    }
+
+    function showSubscribePopup() {
+        const popup = document.getElementById('subscribePopup');
+        popup.classList.remove('hidden');
+        popup.setAttribute('aria-hidden', 'false');
+    }
+
+    function closeSubscribePopup() {
+        const popup = document.getElementById('subscribePopup');
+        popup.classList.add('hidden');
+        popup.setAttribute('aria-hidden', 'true');
+    }
+
+    document.getElementById('subscribePopup')?.addEventListener('click', (e) => {
+        if (e.target === document.getElementById('subscribePopup')) {
+            closeSubscribePopup();
+        }
+    });
+</script>
+}

@@ -1,0 +1,32 @@
+﻿@page "/404"
+@model ErrorNotFoundModel
+@{
+    ViewData["Title"] = "404 Not Found";
+}
+
+<div class="bg-swamp-900 relative min-h-[calc(100vh-64px)]">
+    <div class="absolute inset-0 z-0">
+        <img src="~/src/shrek.jpg"
+             alt="Lonely toilet"
+             class="w-full h-full object-cover object-center">
+        <div class="absolute inset-0 bg-swamp-900/40"></div>
+    </div>
+
+    <div class="relative z-10 min-h-[calc(100vh-64px)] flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl font-extrabold text-white sm:text-5xl md:text-6xl">
+                404 Not Found
+            </h1>
+            <p class="mt-4 max-w-md mx-auto text-lg text-swamp-300 sm:text-xl md:mt-6 md:max-w-2xl">
+                What are you doing in my swamp!?
+            </p>
+
+            <div class="mt-8">
+                <a asp-page="/Index"
+                   class="inline-block bg-swamp-500 text-white px-8 py-3 rounded-full text-lg font-semibold hover:bg-swamp-600 transition-colors">
+                    Back to Home
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
