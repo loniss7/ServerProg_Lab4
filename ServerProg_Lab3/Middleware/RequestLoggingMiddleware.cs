@@ -18,7 +18,6 @@ public sealed class RequestLoggingMiddleware
 
     public async Task InvokeAsync(HttpContext context)
     {
-        // Guard против двойного логирования при re-execute 404
         const string LoggedKey = "__request_logged__";
         if (context.Items.ContainsKey(LoggedKey))
         {
@@ -31,7 +30,6 @@ public sealed class RequestLoggingMiddleware
 
         string ip = context.Connection.RemoteIpAddress?.ToString() ?? "unknown";
 
-        // Чтобы получить "сырой" URL для исходного запроса при re-execute
         var reExec = context.Features.Get<IStatusCodeReExecuteFeature>();
 
         string path = reExec?.OriginalPath ?? context.Request.Path.ToString();

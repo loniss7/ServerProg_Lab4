@@ -1,0 +1,97 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options directory
+.vs/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Rider
+.idea/
+*.sln.iml
+*.swp
+*.swo
+*~
+
+# NuGet Packages
+*.nupkg
+*.nupkg.sha512
+*.snupkg
+.nuget/
+
+# NuGet Package Manager formats other than .nupkg
+*.nuspec
+NuGetPackageManager.config
+
+# Package Manager files
+packages.lock.json
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Local History for Visual Studio
+.localhistory/
+
+# Visual Studio History (VSHistory) files
+.vshistory/
+
+# BeatPulse healthcheck temp database
+healthchecksdb
+
+# Backup & swap files
+*.bak
+*.swp
+*.swo
+*~
+
+# Application logs
+requests.log
+*.log
+
+# Runtime Data
+appsettings.Development.json
+appsettings.Production.json
+
+# OS specific files
+.DS_Store
+Thumbs.db
+*.~undo-tree~
+
+# Project specific
+/publish/
+/PublishProfiles/
+
+# dotnet user-secrets
+.user-secrets
+secrets/
+
+# Unit test results
+TestResults/
+*.trx
+*.coverage
+
+# Code coverage
+coverage/
+OpenCover/
+
+# Build folder
+/artifacts/
