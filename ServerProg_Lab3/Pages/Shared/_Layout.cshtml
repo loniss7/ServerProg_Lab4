@@ -44,6 +44,24 @@
             opacity: 1;
             transform: scaleY(1);
         }
+
+        .result {
+            padding: 0.35rem 0.5rem;
+            border-radius: 0.5rem;
+            font-weight: 500;
+        }
+
+        .result.success {
+            color: #14532d;
+            background-color: #dcfce7;
+            border: 1px solid #86efac;
+        }
+
+        .result.error {
+            color: #7f1d1d;
+            background-color: #fee2e2;
+            border: 1px solid #fca5a5;
+        }
     </style>
 </head>
 <body class="bg-swamp-50">
@@ -54,6 +72,7 @@
     </main>
 
     <partial name="_Footer" />
+    <script src="~/js/site.js" asp-append-version="true"></script>
 
     <script>
         const mobileMenuButton = document.getElementById('mobile-menu-button');

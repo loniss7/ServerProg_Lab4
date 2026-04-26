@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "ZZym8tLgl/E=",
+  "dgSpecHash": "NS2C126QygE=",
   "success": true,
   "projectFilePath": "C:\\Users\\sassy\\Documents\\study\\ServerProg\\ServerProg_Lab3\\ServerProg_Lab3\\ServerProg_Lab3.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\sassy\\.nuget\\packages\\csvhelper\\33.1.0\\csvhelper.33.1.0.nupkg.sha512",
+    "C:\\Users\\sassy\\.nuget\\packages\\mailtrap.net\\1.1.4-alpha\\mailtrap.net.1.1.4-alpha.nupkg.sha512",
+    "C:\\Users\\sassy\\.nuget\\packages\\system.text.encodings.web\\8.0.0\\system.text.encodings.web.8.0.0.nupkg.sha512",
+    "C:\\Users\\sassy\\.nuget\\packages\\system.text.json\\8.0.3\\system.text.json.8.0.3.nupkg.sha512"
+  ],
   "logs": []
 }

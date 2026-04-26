@@ -14,47 +14,53 @@
                 <p class="text-swamp-700">Send a message that'll hop straight to our team</p>
             </div>
 
-            <form id="contactForm" class="space-y-6">
+            <form id="contactForm" method="post" asp-antiforgery="true" class="space-y-6">
+                @if (!ViewContext.ViewData.ModelState.IsValid)
+                {
+                    <div asp-validation-summary="ModelOnly" class="rounded-lg border border-red-300 bg-red-50 px-4 py-3 text-red-700"></div>
+                }
+
                 <div>
-                    <label class="block text-sm font-medium text-swamp-700 mb-1">
+                    <label asp-for="Input.Name" class="block text-sm font-medium text-swamp-700 mb-1">
                         Your Name
                     </label>
-                    <input type="text"
-                           required
+                    <input asp-for="Input.Name"
                            class="w-full px-4 py-2 border border-swamp-200 rounded-lg focus:ring-2 focus:ring-swamp-400 focus:border-transparent"
                            placeholder="Viggo The Frogger">
+                    <span asp-validation-for="Input.Name" class="mt-1 block text-sm text-red-700"></span>
                 </div>
 
                 <div>
-                    <label class="block text-sm font-medium text-swamp-700 mb-1">
+                    <label asp-for="Input.Email" class="block text-sm font-medium text-swamp-700 mb-1">
                         Your Email
                     </label>
-                    <input type="email"
-                           required
+                    <input asp-for="Input.Email"
                            class="w-full px-4 py-2 border border-swamp-200 rounded-lg focus:ring-2 focus:ring-swamp-400 focus:border-transparent"
                            placeholder="croak@swamp.edu">
+                    <span asp-validation-for="Input.Email" class="mt-1 block text-sm text-red-700"></span>
                 </div>
 
                 <div>
-                    <label class="block text-sm font-medium text-swamp-700 mb-1">
+                    <label asp-for="Input.Topic" class="block text-sm font-medium text-swamp-700 mb-1">
                         Message Topic
                     </label>
-                    <select class="w-full px-4 py-2 border border-swamp-200 rounded-lg focus:ring-2 focus:ring-swamp-400 focus:border-transparent">
-                        <option>General Question</option>
-                        <option>Bug Report</option>
-                        <option>Feature Request</option>
-                        <option>Partnership</option>
+                    <select asp-for="Input.Topic" class="w-full px-4 py-2 border border-swamp-200 rounded-lg focus:ring-2 focus:ring-swamp-400 focus:border-transparent">
+                        <option value="General Question">General Question</option>
+                        <option value="Bug Report">Bug Report</option>
+                        <option value="Feature Request">Feature Request</option>
+                        <option value="Partnership">Partnership</option>
                     </select>
+                    <span asp-validation-for="Input.Topic" class="mt-1 block text-sm text-red-700"></span>
                 </div>
 
                 <div>
-                    <label class="block text-sm font-medium text-swamp-700 mb-1">
+                    <label asp-for="Input.Message" class="block text-sm font-medium text-swamp-700 mb-1">
                         Your Message
                     </label>
-                    <textarea rows="5"
-                              required
+                    <textarea asp-for="Input.Message" rows="5"
                               class="w-full px-4 py-2 border border-swamp-200 rounded-lg focus:ring-2 focus:ring-swamp-400 focus:border-transparent"
                               placeholder="Type your message here..."></textarea>
+                    <span asp-validation-for="Input.Message" class="mt-1 block text-sm text-red-700"></span>
                 </div>
 
                 <div class="text-center">
@@ -75,11 +81,12 @@
 </div>
 
 <div id="contactSuccess"
-     class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-[100]">
+     class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-[100]"
+     aria-hidden="true">
     <div class="bg-white rounded-xl max-w-md w-full p-6 relative shadow-lg">
         <div class="text-center">
             <div class="mx-auto w-24 h-24 bg-swamp-100 rounded-full flex items-center justify-center mb-4">
-                <img src="~/images/green-toad-wink.svg" alt="The toad approves" class="w-16 h-16">
+                <img src="~/src/green-toad-wink.svg" alt="The toad approves" class="w-16 h-16">
             </div>
             <h3 class="text-xl font-bold text-swamp-900 mb-2">Message Sent!</h3>
             <p class="text-swamp-700">
@@ -95,26 +102,19 @@
 </div>
 
 @section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
     <script>
-        document.getElementById('contactForm')?.addEventListener('submit', function (e) {
-            e.preventDefault();
-
-            if (this.checkValidity()) {
-                showContactSuccess();
-                this.reset();
-            }
-        });
-
         function showContactSuccess() {
             const modal = document.getElementById('contactSuccess');
-            modal.classList.remove('hidden');
-            modal.setAttribute('aria-hidden', 'false');
+            modal?.classList.remove('hidden');
+            modal?.setAttribute('aria-hidden', 'false');
         }
 
         function closeContactSuccess() {
             const modal = document.getElementById('contactSuccess');
-            modal.classList.add('hidden');
-            modal.setAttribute('aria-hidden', 'true');
+            modal?.classList.add('hidden');
+            modal?.setAttribute('aria-hidden', 'true');
         }
 
         document.getElementById('contactSuccess')?.addEventListener('click', (e) => {
@@ -122,5 +122,10 @@
                 closeContactSuccess();
             }
         });
+
+        const shouldOpenSuccessModal = @(!string.IsNullOrWhiteSpace(Model.SuccessMessage) ? "true" : "false");
+        if (shouldOpenSuccessModal) {
+            showContactSuccess();
+        }
     </script>
 }

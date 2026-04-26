@@ -30,10 +30,11 @@
 
             <div>
                 <h4 class="text-sm font-semibold">Stay Updated</h4>
-                <form class="mt-4 flex" onsubmit="handleSubscribe(event)">
+                <form id="emailForm" class="mt-4 flex">
                     <input
                         type="email"
-                        id="subscribeEmail"
+                        id="email"
+                        name="email"
                         placeholder="Enter your email"
                         required
                         class="px-4 py-2 rounded-l-full flex-1 text-swamp-900 border border-swamp-200 focus:ring-2 focus:ring-swamp-400 focus:border-transparent">
@@ -43,6 +44,7 @@
                         Subscribe
                     </button>
                 </form>
+                <div id="result" class="hidden mt-2 text-sm"></div>
             </div>
         </div>
     </div>
