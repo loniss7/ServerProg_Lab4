@@ -23,8 +23,8 @@ document.getElementById("emailForm")?.addEventListener("submit", async (e) => {
 
         resultDiv.className = `result mt-2 text-sm ${response.ok ? "success" : "error"}`;
         resultDiv.textContent = response.ok
-            ? `✅ ${result.message}`
-            : `❌ ${result.error ?? "Server error"}`;
+            ? `${result.message}`
+            : `${result.error ?? "Server error"}`;
         resultDiv.style.display = "block";
 
         if (response.ok) {
@@ -32,7 +32,7 @@ document.getElementById("emailForm")?.addEventListener("submit", async (e) => {
         }
     } catch (err) {
         resultDiv.className = "result mt-2 text-sm error";
-        resultDiv.textContent = `❌ Ошибка сети или сервера: ${err.message}`;
+        resultDiv.textContent = `Ошибка сети или сервера: ${err.message}`;
         resultDiv.style.display = "block";
     }
 });

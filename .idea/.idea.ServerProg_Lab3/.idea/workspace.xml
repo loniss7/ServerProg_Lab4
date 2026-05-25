@@ -4,43 +4,50 @@
     <projectFile profileName="IIS Express">ServerProg_Lab3/ServerProg_Lab3.csproj</projectFile>
     <projectFile profileName="http">ServerProg_Lab3/ServerProg_Lab3.csproj</projectFile>
     <projectFile profileName="https">ServerProg_Lab3/ServerProg_Lab3.csproj</projectFile>
+    <projectFile>ServerProg_Lab5/ServerProg_Lab5.csproj</projectFile>
   </component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ea60187e-f341-4656-91d0-6dbb12bd5853" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/404.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/4x3_Photo_of_a_messy_desk_with_table.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/Standard_Mode_a_looed_gif_of_a_pixel_frog_flyi.mp4" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/about.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/contact.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/feed.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/green-toad-logo.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/green-toad-sad.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/green-toad-wink.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/istockphoto-1464399789-1024x1024.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/istockphoto-831860650-1024x1024.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/login.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/messeger.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/post.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/privacy.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/professor-about.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/profile.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/register.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/shrek.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ServerProg_Lab5/wwwroot/src/tos.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.ServerProg_Lab3/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.ServerProg_Lab3/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/Pages/Contact.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/Pages/Contact.cshtml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/Pages/Contact.cshtml.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/Pages/Contact.cshtml.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/Pages/Index.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/Pages/Index.cshtml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/Pages/Shared/_Footer.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/Pages/Shared/_Footer.cshtml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/Pages/Shared/_Layout.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/Pages/Shared/_Layout.cshtml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/Program.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/ServerProg_Lab3.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/ServerProg_Lab3.csproj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/appsettings.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/bin/Debug/net8.0/ServerProg_Lab3.deps.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/bin/Debug/net8.0/ServerProg_Lab3.deps.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerProg_Lab3.sln" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3.sln" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/bin/Debug/net8.0/ServerProg_Lab3.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/bin/Debug/net8.0/ServerProg_Lab3.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/bin/Debug/net8.0/ServerProg_Lab3.exe" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/bin/Debug/net8.0/ServerProg_Lab3.exe" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/bin/Debug/net8.0/ServerProg_Lab3.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/bin/Debug/net8.0/ServerProg_Lab3.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/bin/Debug/net8.0/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/bin/Debug/net8.0/appsettings.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/obj/Debug/net8.0/ServerProg_Lab3.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/obj/Debug/net8.0/ServerProg_Lab3.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/obj/Debug/net8.0/ServerProg_Lab3.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/obj/Debug/net8.0/ServerProg_Lab3.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/obj/Debug/net8.0/ServerProg_Lab3.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/obj/Debug/net8.0/ServerProg_Lab3.assets.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/obj/Debug/net8.0/ServerProg_Lab3.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/obj/Debug/net8.0/ServerProg_Lab3.csproj.CoreCompileInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/obj/Debug/net8.0/ServerProg_Lab3.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/obj/Debug/net8.0/ServerProg_Lab3.csproj.FileListAbsolute.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/obj/Debug/net8.0/ServerProg_Lab3.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/obj/Debug/net8.0/ServerProg_Lab3.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/obj/Debug/net8.0/ServerProg_Lab3.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/obj/Debug/net8.0/ServerProg_Lab3.pdb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/obj/Debug/net8.0/apphost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/obj/Debug/net8.0/apphost.exe" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/obj/Debug/net8.0/ref/ServerProg_Lab3.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/obj/Debug/net8.0/ref/ServerProg_Lab3.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/obj/Debug/net8.0/refint/ServerProg_Lab3.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/obj/Debug/net8.0/refint/ServerProg_Lab3.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/obj/ServerProg_Lab3.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/obj/ServerProg_Lab3.csproj.nuget.dgspec.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/obj/ServerProg_Lab3.csproj.nuget.g.targets" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/obj/ServerProg_Lab3.csproj.nuget.g.targets" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/obj/project.assets.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/obj/project.nuget.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/obj/project.packagespec.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/obj/rider.project.model.nuget.info" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/obj/rider.project.restore.info" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/requests.log" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/requests.log" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/wwwroot/js/site.js" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/wwwroot/js/site.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ServerProg_Lab3/wwwroot/src" beforeDir="false" afterPath="$PROJECT_DIR$/ServerProg_Lab3/wwwroot/src" afterDir="false" />
@@ -60,7 +67,9 @@
   </component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/861c7b016fe7484a95a415f01fa68ffc4200/21/f495f33a/MailtrapClient.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/16287c88556dc7d01dc071382efec8e0b8c513ac0fb4af2cd7c246b2301474/Validator.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/16a8916fa6cc91647d6084cf3358697be586439df3f5ddca6aa969c5169bb8bc/SmtpClient.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/1b7d7cb6609f8d85f36dfd4df6123c8060f4fd5e1699c5f959de6e918d7351/RazorPageOfT.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/3eab2556a6e1dddc71dd7dd41efa5153ec50a4b7394940f26c808fcbb5dec9d/PageModel.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/fd7d9e149cbbabd0881bdf158b43cba6590b8a0f51845d7b6b7f76e8fc69485/ValidationContext.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/ServerProg_Lab3/Middleware/RequestLoggingMiddleware.cs" root0="FORCE_HIGHLIGHTING" />
@@ -72,7 +81,13 @@
     <setting file="file://$PROJECT_DIR$/ServerProg_Lab3/Pages/Shared/_Footer.cshtml.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/ServerProg_Lab3/Pages/Tos.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/ServerProg_Lab3/Pages/Tos.cshtml.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/ServerProg_Lab5/Program.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/ServerProg_Lab5/Views/Feed/_ViewStart.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
   </component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6
 }</component>
@@ -81,27 +96,56 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    ".NET Launch Settings Profile.ServerProg_Lab3: IIS Express.executor": "Run",
-    ".NET Launch Settings Profile.ServerProg_Lab3: http.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "junie.onboarding.icon.badge.shown": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "to.speed.mode.migration.done": "true",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;.NET Launch Settings Profile.ServerProg_Lab3: IIS Express.executor&quot;: &quot;Run&quot;,
+    &quot;.NET Launch Settings Profile.ServerProg_Lab3: http.executor&quot;: &quot;Run&quot;,
+    &quot;.NET Project.ServerProg_Lab5.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;sqlite&quot;
+    ]
   }
-}]]></component>
-  <component name="RunManager" selected=".NET Launch Settings Profile.ServerProg_Lab3: http">
+}</component>
+  <component name="RunManager" selected=".NET Project.ServerProg_Lab5">
+    <configuration name="ServerProg_Lab5" type="DotNetProject" factoryName=".NET Project">
+      <option name="EXE_PATH" value="" />
+      <option name="PROGRAM_PARAMETERS" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="PASS_PARENT_ENVS" value="1" />
+      <option name="USE_EXTERNAL_CONSOLE" value="0" />
+      <option name="ENV_FILE_PATHS" value="" />
+      <option name="REDIRECT_INPUT_PATH" value="" />
+      <option name="PTY_MODE" value="Auto" />
+      <option name="MIXED_MODE_DEBUG" value="0" />
+      <option name="USE_MONO" value="0" />
+      <option name="RUNTIME_ARGUMENTS" value="" />
+      <option name="AUTO_ATTACH_CHILDREN" value="0" />
+      <option name="PROJECT_PATH" value="$PROJECT_DIR$/ServerProg_Lab5/ServerProg_Lab5.csproj" />
+      <option name="PROJECT_EXE_PATH_TRACKING" value="1" />
+      <option name="PROJECT_ARGUMENTS_TRACKING" value="1" />
+      <option name="PROJECT_WORKING_DIRECTORY_TRACKING" value="1" />
+      <option name="PROJECT_KIND" value="DotNetCore" />
+      <option name="PROJECT_TFM" value="" />
+      <method v="2">
+        <option name="Build" />
+      </method>
+    </configuration>
     <configuration name="ServerProg_Lab3: IIS Express" type="LaunchSettings" factoryName=".NET Launch Settings Profile">
       <option name="LAUNCH_PROFILE_PROJECT_FILE_PATH" value="$PROJECT_DIR$/ServerProg_Lab3/ServerProg_Lab3.csproj" />
       <option name="LAUNCH_PROFILE_TFM" value="net8.0" />
@@ -166,6 +210,18 @@
       <workItem from="1774245719158" duration="659000" />
       <workItem from="1776673372119" duration="3141000" />
       <workItem from="1777150064464" duration="12019000" />
+      <workItem from="1777199260262" duration="12699000" />
+      <workItem from="1777879882526" duration="2181000" />
+      <workItem from="1777882445590" duration="1097000" />
+      <workItem from="1777886407789" duration="2302000" />
+      <workItem from="1777889691961" duration="734000" />
+      <workItem from="1779459102451" duration="10666000" />
+      <workItem from="1779491469103" duration="375000" />
+      <workItem from="1779497468710" duration="606000" />
+      <workItem from="1779498270256" duration="98000" />
+      <workItem from="1779525227140" duration="4542000" />
+      <workItem from="1779532552478" duration="2221000" />
+      <workItem from="1779540991047" duration="628000" />
     </task>
     <servers />
   </component>
@@ -191,32 +247,6 @@
           <properties exception="System.Threading.ThreadAbortException" breakIfHandledByOtherCode="false" displayValue="System.Threading.ThreadAbortException" />
           <option name="timeStamp" value="3" />
         </breakpoint>
-        <line-breakpoint enabled="true" type="DotNet Breakpoints">
-          <url>file://$PROJECT_DIR$/ServerProg_Lab3/Services/MailService.cs</url>
-          <line>34</line>
-          <properties documentPath="C:\Users\sassy\Documents\study\ServerProg\ServerProg_Lab3\ServerProg_Lab3\Services\MailService.cs" containingFunctionPresentation="Method 'SendEmailAsync'">
-            <startOffsets>
-              <option value="1092" />
-            </startOffsets>
-            <endOffsets>
-              <option value="1425" />
-            </endOffsets>
-          </properties>
-          <option name="timeStamp" value="4" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="DotNet Breakpoints">
-          <url>file://$PROJECT_DIR$/ServerProg_Lab3/Services/MailService.cs</url>
-          <line>57</line>
-          <properties documentPath="C:\Users\sassy\Documents\study\ServerProg\ServerProg_Lab3\ServerProg_Lab3\Services\MailService.cs" containingFunctionPresentation="Method 'SendEmailAsync'">
-            <startOffsets>
-              <option value="1916" />
-            </startOffsets>
-            <endOffsets>
-              <option value="2000" />
-            </endOffsets>
-          </properties>
-          <option name="timeStamp" value="6" />
-        </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
   </component>
